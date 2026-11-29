@@ -18,38 +18,11 @@
         "description": "No description available."
     },
     {
-        "title": "AI Engineer",
-        "company": "Workday",
+        "title": "Online Software Engineer - EA SPORTS™ NHL",
+        "company": "EA SPORTS",
         "location": "Vancouver, British Columbia, Canada",
         "date": "2026-11-28",
-        "link": "https://www.linkedin.com/jobs/view/4450403414",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Agentic AI Optimization Developer",
-        "company": "Equifax",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-11-28",
-        "link": "https://www.linkedin.com/jobs/view/4452755873",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Software Developer — Get Paid to Build Your Own Project with an AI Coding Assistant",
-        "company": "Alignerr",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-11-28",
-        "link": "https://www.linkedin.com/jobs/view/4493967748",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "ServiceNow Platform Specialist",
-        "company": "Alimentiv",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-11-28",
-        "link": "https://www.linkedin.com/jobs/view/4495353564",
+        "link": "https://www.linkedin.com/jobs/view/4458013595",
         "site": "linkedin",
         "description": "No description available."
     },
@@ -63,11 +36,29 @@
         "description": "No description available."
     },
     {
-        "title": "Systems Integrator – Industrial Automation & SCADA",
-        "company": "WSP in Canada",
+        "title": "Embedded Software Engineer",
+        "company": "Analog Devices",
         "location": "Vancouver, British Columbia, Canada",
         "date": "2026-11-28",
-        "link": "https://www.linkedin.com/jobs/view/4486277991",
+        "link": "https://www.linkedin.com/jobs/view/4469381003",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "ServiceNow Platform Specialist",
+        "company": "Alimentiv",
+        "location": "Vancouver, British Columbia, Canada",
+        "date": "2026-11-28",
+        "link": "https://www.linkedin.com/jobs/view/4495353564",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Software Developer — Get Paid to Build Your Own Project with an AI Coding Assistant",
+        "company": "Alignerr",
+        "location": "Vancouver, British Columbia, Canada",
+        "date": "2026-11-28",
+        "link": "https://www.linkedin.com/jobs/view/4493967748",
         "site": "linkedin",
         "description": "No description available."
     },
@@ -81,11 +72,20 @@
         "description": "No description available."
     },
     {
-        "title": "Embedded Software Engineer",
-        "company": "Analog Devices",
+        "title": "AI Engineer",
+        "company": "Workday",
         "location": "Vancouver, British Columbia, Canada",
         "date": "2026-11-28",
-        "link": "https://www.linkedin.com/jobs/view/4469381003",
+        "link": "https://www.linkedin.com/jobs/view/4450403414",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Systems Integrator – Industrial Automation & SCADA",
+        "company": "WSP in Canada",
+        "location": "Vancouver, British Columbia, Canada",
+        "date": "2026-11-28",
+        "link": "https://www.linkedin.com/jobs/view/4486277991",
         "site": "linkedin",
         "description": "No description available."
     },
@@ -99,20 +99,20 @@
         "description": "No description available."
     },
     {
-        "title": "Online Software Engineer - EA SPORTS™ NHL",
-        "company": "EA SPORTS",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-11-28",
-        "link": "https://www.linkedin.com/jobs/view/4458013595",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
         "title": "Engineer - Machine Learning SW Verification",
         "company": "Qualcomm",
         "location": "Markham, Ontario, Canada",
         "date": "2026-11-28",
         "link": "https://www.linkedin.com/jobs/view/4495387342",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "FY27 Intern - PAL Firmware Development Internship - Canada (16 months)",
+        "company": "Qualcomm",
+        "location": "Markham, Ontario, Canada",
+        "date": "2026-11-28",
+        "link": "https://www.linkedin.com/jobs/view/4469688261",
         "site": "linkedin",
         "description": "No description available."
     },
@@ -144,29 +144,20 @@
         "description": "No description available."
     },
     {
-        "title": "Associate Delivery Consultant Intern – AIML, AWS Professional Services",
-        "company": "Amazon Web Services (AWS)",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-11-28",
-        "link": "https://www.linkedin.com/jobs/view/4495889853",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Appian Developer FCC (Contract)",
-        "company": "Fidelity Canada",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-11-28",
-        "link": "https://www.linkedin.com/jobs/view/4422202846",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
         "title": "Software Engineer, AI",
         "company": "Softchoice",
         "location": "Oakville, Ontario, Canada",
         "date": "2026-11-28",
         "link": "https://www.linkedin.com/jobs/view/4470730264",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Agentic AI Optimization Developer",
+        "company": "Equifax",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-11-28",
+        "link": "https://www.linkedin.com/jobs/view/4452755873",
         "site": "linkedin",
         "description": "No description available."
     },
@@ -180,101 +171,128 @@
         "description": "No description available."
     },
     {
-        "title": "FY27 Intern - PAL Firmware Development Internship - Canada (16 months)",
-        "company": "Qualcomm",
-        "location": "Markham, Ontario, Canada",
+        "title": "Software Engineer, Driver Experience",
+        "company": "Lyft",
+        "location": "Toronto, Ontario, Canada",
         "date": "2026-11-28",
-        "link": "https://www.linkedin.com/jobs/view/4469688261",
+        "link": "https://www.linkedin.com/jobs/view/4471153482",
         "site": "linkedin",
         "description": "No description available."
     },
     {
-        "title": "Full-stack Developer - Agentic Platform Support",
-        "company": "Air Canada",
+        "title": "Appian Developer FCC (Contract)",
+        "company": "Fidelity Canada",
         "location": "Toronto, Ontario, Canada",
-        "date": "2026-11-27",
-        "link": "https://www.linkedin.com/jobs/view/4493841214",
+        "date": "2026-11-28",
+        "link": "https://www.linkedin.com/jobs/view/4422202846",
         "site": "linkedin",
         "description": "No description available."
     },
     {
-        "title": "Intermediate Test Engineer, E-commerce - Temporary (9 months)",
-        "company": "Arc'teryx Equipment",
-        "location": "North Vancouver, British Columbia, Canada",
-        "date": "2026-11-27",
-        "link": "https://www.linkedin.com/jobs/view/4495888463",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Analytics Engineer, Growth Intelligence",
-        "company": "Wonderbrands",
-        "location": "Etobicoke, Ontario, Canada",
-        "date": "2026-11-27",
-        "link": "https://www.linkedin.com/jobs/view/4496000086",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Développeur d’applications par pile complète - Support de la plateforme Agentic",
-        "company": "Air Canada",
+        "title": "Intermediate Software Developer",
+        "company": "Propel Holdings",
         "location": "Toronto, Ontario, Canada",
-        "date": "2026-11-27",
-        "link": "https://www.linkedin.com/jobs/view/4493836493",
+        "date": "2026-11-28",
+        "link": "https://www.linkedin.com/jobs/view/4488426721",
         "site": "linkedin",
         "description": "No description available."
     },
     {
-        "title": "Software Developer - Networking (Flow)",
-        "company": "Nutanix",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-11-27",
-        "link": "https://www.linkedin.com/jobs/view/4495557581",
+        "title": "Housing Systems Specialist",
+        "company": "York University",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-11-28",
+        "link": "https://www.linkedin.com/jobs/view/4496038902",
         "site": "linkedin",
         "description": "No description available."
     },
     {
-        "title": "Site Reliability Engineering I",
-        "company": "Loblaw Companies Limited",
-        "location": "Brampton, Ontario, Canada",
-        "date": "2026-11-27",
-        "link": "https://www.linkedin.com/jobs/view/4495878914",
+        "title": "Bilingual BI Developer",
+        "company": "Iceberg Finance",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-11-28",
+        "link": "https://www.linkedin.com/jobs/view/4487354456",
         "site": "linkedin",
         "description": "No description available."
     },
     {
-        "title": "Software Engineering Developer 1",
-        "company": "Symcor",
+        "title": "Clinical Database Programmer",
+        "company": "Alimentiv",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-11-28",
+        "link": "https://www.linkedin.com/jobs/view/4495354567",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Quality Engineer I",
+        "company": "TD",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-11-28",
+        "link": "https://www.linkedin.com/jobs/view/4487011175",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Software Developer — Get Paid to Build Your Own Project with an AI Coding Assistant",
+        "company": "Alignerr",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-11-28",
+        "link": "https://www.linkedin.com/jobs/view/4493975568",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Cloud Platform Engineering",
+        "company": "CGI",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-11-28",
+        "link": "https://www.linkedin.com/jobs/view/4480392838",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Software Engineer, Global Payments Technology (Backend Java Developer)",
+        "company": "Scotiabank",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-11-28",
+        "link": "https://www.linkedin.com/jobs/view/4442688549",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Apps Support Intmd Analyst - Officer",
+        "company": "Citi",
         "location": "Mississauga, Ontario, Canada",
-        "date": "2026-11-27",
-        "link": "https://www.linkedin.com/jobs/view/4495891397",
+        "date": "2026-11-28",
+        "link": "https://www.linkedin.com/jobs/view/4487622403",
         "site": "linkedin",
         "description": "No description available."
     },
     {
-        "title": "Quality Assurance Analyst, Firmware",
-        "company": "STRIVE Recruitment Inc.",
-        "location": "Burnaby, British Columbia, Canada",
-        "date": "2026-11-27",
-        "link": "https://www.linkedin.com/jobs/view/4495893180",
+        "title": "Cloud Database Administrator - 12-Month Contract",
+        "company": "FNZ",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-11-28",
+        "link": "https://www.linkedin.com/jobs/view/4469781055",
         "site": "linkedin",
         "description": "No description available."
     },
     {
-        "title": "SAP Consultant",
-        "company": "KPMG Canada",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-11-27",
-        "link": "https://www.linkedin.com/jobs/view/4495880742",
+        "title": "Data Operations & Solutions Analyst",
+        "company": "Canaccord Genuity Group Inc.",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-11-28",
+        "link": "https://www.linkedin.com/jobs/view/4479644265",
         "site": "linkedin",
         "description": "No description available."
     },
     {
-        "title": "Analyst, Business Systems",
-        "company": "Fraser Health Authority",
-        "location": "Surrey, British Columbia, Canada",
-        "date": "2026-11-27",
-        "link": "https://www.linkedin.com/jobs/view/4495898102",
+        "title": "Full Stack Engineer",
+        "company": "Tata Consultancy Services",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-11-28",
+        "link": "https://www.linkedin.com/jobs/view/4495383590",
         "site": "linkedin",
         "description": "No description available."
     }
