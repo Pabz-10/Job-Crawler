@@ -1,118 +1,199 @@
 [
     {
-        "title": "Data Engineer Backend",
-        "company": "Flagler Health",
+        "title": "Software Development Engineer",
+        "company": "Connor, Clark & Lunn Investment Management (CC&L)",
         "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4495125864",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4455560126",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Software Developer",
+        "company": "Scotiabank",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4480726233",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "LLM Engineer",
+        "company": "ZS",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4475271838",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Software Engineer, Securities Finance",
+        "company": "Alpaca",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4490005099",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Machine Learning Engineer",
+        "company": "Zurich Canada",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4480744714",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Apps Dev Intmd Programmer Analyst",
+        "company": "Citi",
+        "location": "Mississauga, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4489206325",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Software Engineer (Systems)",
+        "company": "Kabam",
+        "location": "Vancouver, British Columbia, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4497877029",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "AI Builder",
+        "company": "Clarity (formerly Hiive)",
+        "location": "Vancouver, British Columbia, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4478981235",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "AI Scientist & Engineer, Assurance Innovation Lab",
+        "company": "BDO Canada",
+        "location": "Vancouver, British Columbia, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4466470718",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Software Development Engineer, Elastic Block Store",
+        "company": "Amazon Web Services (AWS)",
+        "location": "Vancouver, British Columbia, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4481787492",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Curam Developer",
+        "company": "Deloitte",
+        "location": "Vancouver, British Columbia, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4497896730",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Software Development Engineer, Navigator",
+        "company": "Amazon",
+        "location": "Vancouver, British Columbia, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4481747746",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Intermediate Backend Developer",
+        "company": "Highspring",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4498169896",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Software Engineer (AI Training)",
+        "company": "Alignerr",
+        "location": "Vancouver, British Columbia, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4497899560",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Back End Developer (AI Infrastructure)",
+        "company": "Alignerr",
+        "location": "Vancouver, British Columbia, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4497891447",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Front-End Developer - Netflix Animation Studios",
+        "company": "Netflix",
+        "location": "Vancouver, British Columbia, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4462537330",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": ".NEt Developer with VB / C# / Crystal Reports",
+        "company": "HRConnects",
+        "location": "Vancouver, British Columbia, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4498184485",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Software Dev Engineer",
+        "company": "Amazon",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4490322786",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Software Engineer",
+        "company": "Thomson Reuters",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4481189188",
         "site": "linkedin",
         "description": "No description available."
     },
     {
         "title": "Entry Level Software Developer",
         "company": "Revature",
+        "location": "Mississauga, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4497155074",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Associate, Software Engineer, New Grad Card Expansion",
+        "company": "Capital One",
         "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4495184089",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4498189210",
         "site": "linkedin",
         "description": "No description available."
     },
     {
-        "title": "Angular Developer",
-        "company": "Kumaran Systems",
-        "location": "Greater Toronto Area, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4486705598",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Software Product Designer, Investly",
-        "company": "Fidelity Canada",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4402856437",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Digital Programming and Pricing Coordinator (6-month contract)",
-        "company": "KFC",
-        "location": "Vaughan, Ontario, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4487804334",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "26-147 - Power Platform Solutions Developer",
-        "company": "Métis Nation British Columbia",
-        "location": "Surrey, British Columbia, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4497245564",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Engineer - Accounting Core",
-        "company": "Xero",
+        "title": "Remote Software Developer ($200/hr)",
+        "company": "Turing",
         "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4480450591",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Software Engineering Intern (2027)",
-        "company": "Databricks",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4478603671",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Software Developer — Get Paid to Build Your Own Project with an AI Coding Assistant",
-        "company": "Alignerr",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4495118932",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "AI Marketing & Digital Experience Specialist",
-        "company": "Global University Systems",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4497263526",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Software Engineer I - Development and Quality Engineering",
-        "company": "TD",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4497243669",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "E-Commerce Operations Specialist",
-        "company": "PERGOLUX",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4484825073",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Graduate AI Developer",
-        "company": "EPAM Systems",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4496690964",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4497109935",
         "site": "linkedin",
         "description": "No description available."
     },
@@ -120,593 +201,440 @@
         "title": "Junior ServiceNow Developer",
         "company": "Ledcor",
         "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "link": "https://www.linkedin.com/jobs/view/4497261124",
         "site": "linkedin",
         "description": "No description available."
     },
     {
-        "title": "Entry Level Software Developer",
-        "company": "Revature",
+        "title": "Business Intelligence Developer (Python/ASP.NET/C#/JavaScript)",
+        "company": "BMO",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4498195769",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Data Engineer (Global Security)",
+        "company": "RBC",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4497878943",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Mobile App Developer",
+        "company": "Legend",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4497863489",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Frontend Engineer, Link",
+        "company": "Stripe",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4490040855",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Program Developer- with Epic experience/Certification",
+        "company": "Accenture",
         "location": "Mississauga, Ontario, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4495169708",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "SWE 1 Mobile Developer (Native iOS)",
-        "company": "Intuit",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4497621916",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Azure Cloud Engineer",
-        "company": "Centric Software",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4475949338",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Student Intern, Automation Support / Development Engineering",
-        "company": "Celestica",
-        "location": "Newmarket, Ontario, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4488386714",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Software Engineer - Full Stack",
-        "company": "Sanofi",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4489630304",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Software Engineer - YAML Experience",
-        "company": "Alignerr",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4495120739",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "FY27 Intern - Firmware Engineering Internship - Canada (16 months)",
-        "company": "Qualcomm",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4488380688",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "AI & Cloud Services Professionals",
-        "company": "Ericsson",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4487959993",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Platform Engineer - Sales and Incentive Applications",
-        "company": "Four Seasons",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4495149521",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Software Development Engineer, Rendering Foundations",
-        "company": "Amazon",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4497253566",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "ITV Specialist Intermediate",
-        "company": "Hitachi Rail",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-02",
-        "link": "https://www.linkedin.com/jobs/view/4495108490",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Software Engineer P3",
-        "company": "OSI Maritime Systems",
-        "location": "Burnaby, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4490532517",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Software Support Engineer",
-        "company": "Boomi",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4494894140",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Software Developer - AI & Intelligent Automation",
-        "company": "Medinet Health Systems Inc",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496669050",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Photonic IC Layout Engineer",
-        "company": "Photonic Inc.",
-        "location": "Coquitlam, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4497070288",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Intermediate Electronics Designer",
-        "company": "Emercom Technologies",
-        "location": "Burnaby, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496634085",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Software Engineer",
-        "company": "ODAIA",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4487975446",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Intermediate DevOps Specialist",
-        "company": "MDA Space",
-        "location": "Richmond, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4487967754",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Programmer/Analyst (ESIS)",
-        "company": "Surrey Schools (School District #36 Surrey)",
-        "location": "Surrey, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496645955",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "AI Engineer",
-        "company": "Remarcable",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4481846559",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Cloud, Automation & AI Engineer Consultant",
-        "company": "Deloitte",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496773246",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Associate Software Engineer-15",
-        "company": "TD",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4497023045",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Software Engineer – Full Stack Developer",
-        "company": "Texas Instruments",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4460652315",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Software Engineer",
-        "company": "hireVouch",
-        "location": "Greater Toronto Area, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496759976",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Business Analyst",
-        "company": "Deloitte",
-        "location": "Burlington, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496756962",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Business Analyst",
-        "company": "Deloitte",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496763778",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Application Developer",
-        "company": "Sobeys",
-        "location": "Mississauga, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4497225928",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "FY27 Intern - Embedded Software Engineering Intern - Canada (16 months)",
-        "company": "Qualcomm",
-        "location": "Markham, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496629491",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Software Engineer, AI/ML Infrastructure",
-        "company": "Thumbtack",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4497230858",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4497106680",
         "site": "linkedin",
         "description": "No description available."
     },
     {
         "title": "Machine Learning Engineer",
-        "company": "Bornea Dynamics",
-        "location": "Beamsville, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496663156",
+        "company": "EvenUp",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4481154512",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Product Engineer",
+        "company": "The Logistics Alliance Inc.",
+        "location": "Mississauga, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4489059342",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Développeur de programmes avec expérience et certification Epic",
+        "company": "Accenture",
+        "location": "Mississauga, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4497114357",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Data (Python) Developer",
+        "company": "DarkVision",
+        "location": "North Vancouver, British Columbia, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4495474877",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "HIL Simulation Integration Engineer",
+        "company": "General Motors",
+        "location": "Oshawa, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4489973959",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "AI Intern, Supply Chain (Winter 2027, 12months)",
+        "company": "Hitachi Rail",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4478940883",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Data Engineer",
+        "company": "Questrade Financial Group",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4497111110",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Software Engineer, Intern (Summer)",
+        "company": "Stripe",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4490042596",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Software Developer",
+        "company": "Fidelity Canada",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4400874414",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Frontend Developer",
+        "company": "Global ERP Solutions",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4497196685",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Frontend Engineer, Growth & Agents",
+        "company": "EvenUp",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4481154524",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Full Stack Developer",
+        "company": "Themesoft Inc.",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4498153580",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Software Product Designer, Investly",
+        "company": "Fidelity Canada",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4402856437",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Full Stack Developer | Developer Designer",
+        "company": "Galent",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4497197791",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "React Developer",
+        "company": "Swoon",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4497197956",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "React Native Developer",
+        "company": "Collabera",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-03",
+        "link": "https://www.linkedin.com/jobs/view/4497176942",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Intern, FORGE",
+        "company": "Wayve",
+        "location": "Greater Vancouver Metropolitan Area",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4497810653",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Student Intern, Developer",
+        "company": "TMX Group",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4496961247",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Web Developer",
+        "company": "The University of British Columbia",
+        "location": "Vancouver, British Columbia, Canada",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4497850081",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Controls Engineer, Body Controls",
+        "company": "Rivian and Volkswagen Group Technologies",
+        "location": "Vancouver, British Columbia, Canada",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4472858722",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Data Engineer",
+        "company": "Lyft",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4489627991",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Electronics Engineering Co-Op",
+        "company": "EnerSys",
+        "location": "Burnaby, British Columbia, Canada",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4496956354",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "ServiceNow Developer",
+        "company": "Rexall Pharmacy Group Ltd.",
+        "location": "Mississauga, Ontario, Canada",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4496963146",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "AI Engineer Intern (Masters)",
+        "company": "Electronic Arts (EA)",
+        "location": "Vancouver, British Columbia, Canada",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4471239257",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "AI Workflow Specialist",
+        "company": "Vagort Nexus",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4496957607",
         "site": "linkedin",
         "description": "No description available."
     },
     {
         "title": "Software Engineer",
-        "company": "Microchip Technology Inc.",
-        "location": "Greater Toronto Area, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4489106722",
+        "company": "PolicyAdvisor",
+        "location": "Oakville, Ontario, Canada",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4496963271",
         "site": "linkedin",
         "description": "No description available."
     },
     {
-        "title": "Engineer, Risk, Risk & Total Fund Management",
-        "company": "CPP Investments | Investissements RPC",
+        "title": "Toronto - Forward Deployed Engineer - Rapid Innovation Lab",
+        "company": "EY",
         "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4487419561",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4488641266",
         "site": "linkedin",
         "description": "No description available."
     },
     {
-        "title": "AI Developer – Actuarial Tools & Automation (PathWise)",
-        "company": "Aon",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4497027908",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "ERP UI/UX Fiori Developer",
-        "company": "Teck Resources Limited",
-        "location": "Greater Vancouver, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4476638651",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Intermediate Product Engineer - Full Stack Python Developer",
-        "company": "Infinite Investment Systems",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496656417",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "(Junior) Data Developer (12-Month Contract)",
-        "company": "BC Financial Services Authority",
+        "title": "Software Developer Embedded Systems I (Full Time) - Canada",
+        "company": "Cisco",
         "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496672561",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4497806295",
         "site": "linkedin",
         "description": "No description available."
     },
     {
-        "title": "Intermediate DevOps/MLOps Engineer",
-        "company": "MDA Space",
+        "title": "GTM Engineer",
+        "company": "Just Appraised",
+        "location": "Vancouver, British Columbia, Canada",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4495444028",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Marketing Business Analyst",
+        "company": "Norsat International",
         "location": "Richmond, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4487969708",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4496973446",
         "site": "linkedin",
         "description": "No description available."
     },
     {
-        "title": "Product Scrum & Functional Consultant - Operate",
-        "company": "Deloitte",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496767640",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Business Analyst",
-        "company": "Deloitte",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496754989",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "User Interface Engineer",
-        "company": "Robert Half",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496623387",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Information Technology Developer Analyst Co-op",
-        "company": "Berkshire Hathaway Group Reinsurance Division",
+        "title": "Android Developer",
+        "company": "Konrad",
         "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496614811",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4495436442",
         "site": "linkedin",
         "description": "No description available."
     },
     {
-        "title": "Software Engineering Intern",
-        "company": "Zynga",
+        "title": "Edge/Systems Engineer",
+        "company": "TAIRC",
+        "location": "Niagara-on-the-Lake, Ontario, Canada",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4495432292",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Software Developer, Front-End Infrastructure",
+        "company": "Clio",
+        "location": "Vancouver, British Columbia, Canada",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4496956896",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Embedded Software Developer",
+        "company": "Fortinet",
+        "location": "Burnaby, British Columbia, Canada",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4497826073",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "SAP iXp Intern – Concur Travel Core & AI Software Developer",
+        "company": "SAP",
+        "location": "Vancouver, British Columbia, Canada",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4487857215",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Software Engineer (Salesforce) (CANADA REMOTE)",
+        "company": "Motorola Solutions",
+        "location": "Greater Vancouver Metropolitan Area",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4487847136",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Frontend Developer",
+        "company": "Pacer Group",
+        "location": "Mississauga, Ontario, Canada",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4495420856",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Digital & Learning Technology Support Assistant",
+        "company": "York University",
         "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4494880072",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4497851130",
         "site": "linkedin",
         "description": "No description available."
     },
     {
-        "title": "AI Research Engineer",
-        "company": "Deloitte",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496753959",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Backend Java Developer",
-        "company": "Fierceli Inc, MBE, SBE",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4497046655",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Analyst/Consultant, Cyber Offensive Testing",
-        "company": "Deloitte",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496765795",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Technical Trainee (Co-op)",
-        "company": "RTS Consulting Automation",
-        "location": "Etobicoke, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496615364",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Ingénieur ou ingénieure de recherche en IA",
-        "company": "Deloitte",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496633364",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "OpenText Analyst - Operate (Future Opportunity)",
-        "company": "Deloitte",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496763767",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Cyber Agentic AI Analyst, Deloitte Global Technology",
-        "company": "Deloitte",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496756917",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Cyber Agentic AI Analyst, Deloitte Global Technology",
-        "company": "Deloitte",
-        "location": "Burlington, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496768607",
+        "title": "Premier développeur ou première développeuse (T et I) (télétravail/hybride)",
+        "company": "CBC/Radio-Canada",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4497841343",
         "site": "linkedin",
         "description": "No description available."
     },
     {
         "title": "Python Developer",
-        "company": "Dexian",
+        "company": "Envision Technology Solutions",
+        "location": "Toronto, Ontario, Canada",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4496979425",
+        "site": "linkedin",
+        "description": "No description available."
+    },
+    {
+        "title": "Software Engineer, Design Systems & AI Tooling",
+        "company": "Citi",
         "location": "Mississauga, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4494375679",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4489650954",
         "site": "linkedin",
         "description": "No description available."
     },
     {
-        "title": "Software Engineering Intern",
-        "company": "Zynga",
+        "title": "Software Engineer - Full Stack",
+        "company": "Pepper",
         "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4494869441",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4496934976",
         "site": "linkedin",
         "description": "No description available."
     },
     {
-        "title": "Intern, Spatial AI",
-        "company": "Wayve",
-        "location": "Greater Vancouver Metropolitan Area",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4497042646",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Java Full Stack Developer",
-        "company": "Iris Software Inc.",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4495967637",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Technical Business Analyst",
-        "company": "Canadian Cancer Society",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4492865251",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Solutions Engineer I",
-        "company": "Diligent",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4494892493",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Technical Art Intern",
-        "company": "Zynga",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4494880073",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Machine Learning Engineering Intern - 12 Month Placement",
-        "company": "Zynga",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4495101362",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Full Stack Web Developer (Police Analytics Specialist)",
-        "company": "Halton Regional Police Service",
-        "location": "Oakville, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496747765",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "AI-Native Full-Stack Developer",
-        "company": "Mark My Work",
-        "location": "Greater Toronto Area, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496631090",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Full-Stack Engineer (React/Python) - TD Asset Management, Portfolio Analytics",
-        "company": "TD",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4497238448",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Salesforce Developer - Digital Customer : Future Opportunities",
-        "company": "Deloitte",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496763758",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Platform & Integration Software Engineer",
-        "company": "Procom",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496649581",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "Student Intern, IT Business Application Development",
-        "company": "Celestica",
-        "location": "Toronto, Ontario, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4487956990",
-        "site": "linkedin",
-        "description": "No description available."
-    },
-    {
-        "title": "ServiceNow Developer, IRM & Security Operations, Deloitte Global Technology",
-        "company": "Deloitte",
-        "location": "Vancouver, British Columbia, Canada",
-        "date": "2026-12-01",
-        "link": "https://www.linkedin.com/jobs/view/4496761865",
+        "title": "Java Software Engineer",
+        "company": "Xoriant",
+        "location": "Greater Vancouver, British Columbia, Canada",
+        "date": "2026-12-02",
+        "link": "https://www.linkedin.com/jobs/view/4497860627",
         "site": "linkedin",
         "description": "No description available."
     }
